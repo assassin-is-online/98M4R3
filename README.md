@@ -13,7 +13,7 @@
 
 **A standalone, menu-driven deployment and restore toolkit for ViciDial servers.**
 
-[![Version](https://img.shields.io/badge/version-1.3.0-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
+[![Version](https://img.shields.io/badge/version-1.3.1-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
 [![Bash](https://img.shields.io/badge/bash-4%2B-1e293b?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Platform](https://img.shields.io/badge/platform-Linux-f59e0b?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
 [![ViciDial](https://img.shields.io/badge/ViciDial-2.14-0ea5e9?style=for-the-badge)](https://www.vicidial.com/)
@@ -34,15 +34,21 @@ rollback script for each one.
 
 > [!NOTE]
 > Designed for a freshly deployed ViciDial web node. Run as **root**.
+>
+> The webphone now brands as **DEAD COW PHONE** and is laid out for the
+> standard ViciDial webphone iframe (**408 x 228px**). Its folder and entry file
+> remain `instaphone/instaphone.php` so existing Webphone URLs and backups keep
+> working.
 
 ### Highlights
 
 - 🧩 **Single-file installer** — all deploy engines embedded and SHA-256 verified at startup
 - 🔍 **Dry-run first** — every option is probed before anything is changed
 - 🛡️ **Independent backups** — each applied option gets its own backup and `rollback.sh`
-- 🎛️ **Nine deployment options** — from admin defaults to InstaPhone and dialer-wide branding
-- ♻️ **Built-in restore** — restore features, InstaPhone, logos, or the Dial Level Controller from backups
+- 🎛️ **Nine deployment options** — from admin defaults to DEAD COW PHONE and dialer-wide branding
+- ♻️ **Built-in restore** — restore features, DEAD COW PHONE, logos, or the Dial Level Controller from backups
 - 🎨 **Custom branding** — logo URL or local file, transparent logos, and favicons
+- 📐 **ViciDial iframe ready** — two-column compact layout fits 408 x 228px without scrollbars
 - 🤖 **Automation-ready** — non-interactive mode with `--yes --select ...`
 
 ---
@@ -93,7 +99,7 @@ sudo ./98M4R3 --dry-run
 5. **Select options** — for example `1,3,7,8,9`, `all`, or `10` to restore.
 6. **Apply** — each selected option runs independently with its own backup,
    log, and rollback script.
-7. **InstaPhone** — if option 9 was applied, the console prints the full PHP
+7. **DEAD COW PHONE** — if option 9 was applied, the console prints the full PHP
    link and offers to update **MODIFY SYSTEM SETTINGS → Webphone URL**.
 
 ---
@@ -110,8 +116,8 @@ sudo ./98M4R3 --dry-run
 | 6 | **IP Whitelist Manager** | Database column, admin page, menu entry, and `VB-firewall` fix |
 | 7 | **LIST ID / LIST NAME** | Adds LIST ID and LIST NAME columns to the Real-Time Main Report (level 8+) |
 | 8 | **Dial Level Controller** | Per-campaign automatic dial level panel |
-| 9 | **InstaPhone + branding** | Webphone deployment, TURN relay, favicon, and dialer-wide logo rebranding |
-| 10 | **Restore from backups** | Restore features, InstaPhone, branding, or Dial Level Controller |
+| 9 | **DEAD COW PHONE + branding** | Webphone deployment, TURN relay, favicon, and dialer-wide logo rebranding |
+| 10 | **Restore from backups** | Restore features, DEAD COW PHONE, branding, or Dial Level Controller |
 
 > [!IMPORTANT]
 > **Option 10 (Restore) must be selected alone.** It launches the embedded
@@ -160,16 +166,16 @@ sudo ./98M4R3 --dry-run
 
 ---
 
-## 🎨 InstaPhone & Branding
+## 🎨 DEAD COW PHONE & Branding
 
 When **option 9** is applied:
 
-- InstaPhone is deployed under the dialer web root.
+- DEAD COW PHONE is deployed under the dialer web root.
 - A custom logo can be taken from an image URL, `file://` URL, or absolute
   local path.
 - Supported image formats include PNG, JPEG, GIF, and WebP. SVG works when
   ImageMagick is available.
-- The script generates the InstaPhone header logo, dialer logo variants, and
+- The script generates the DEAD COW PHONE header logo, dialer logo variants, and
   favicons (including `apple-touch-icon.png`).
 - Generated PNG/GIF assets use a transparent background. JPEG targets receive
   a white background because JPEG does not support transparency.
@@ -191,8 +197,8 @@ Choose option **10** from the interactive menu:
 
 ```text
 98M4R3 Restore
-  [1] Full restore (features + InstaPhone + branding)
-  [2] InstaPhone / branding only
+  [1] Full restore (features + DEAD COW PHONE + branding)
+  [2] DEAD COW PHONE / branding only
   [3] Dial Level Controller only
   [4] List available backups
   [q] Quit
@@ -207,7 +213,7 @@ Or launch it directly:
 ### What restore covers
 
 - Full feature rollback from a `vicidial-feature-install-*` run
-- InstaPhone / CyburPhone / logo / favicon restoration from backups
+- DEAD COW PHONE / CyburPhone / logo / favicon restoration from backups
 - Dial Level Controller rollback
 
 > [!WARNING]
@@ -223,7 +229,7 @@ Or launch it directly:
 | Location | Contents |
 |---|---|
 | `/root/98M4R3-<timestamp>-<pid>/` | `probe-N.log`, `apply-N.log`, Webphone URL DB dump |
-| `/root/vicidial-feature-install-<timestamp>/` | Feature backups, `rollback.sh`, `changes.diff`, `install.log`, InstaPhone backups |
+| `/root/vicidial-feature-install-<timestamp>/` | Feature backups, `rollback.sh`, `changes.diff`, `install.log`, DEAD COW PHONE backups |
 | `/root/vicidial-dial-level-<timestamp>.*/` | Dial Level backups, `rollback.sh`, `changes.diff` |
 
 Each option is idempotent and reports “no change” when the requested state is
@@ -280,16 +286,16 @@ option is marked unavailable before any change.
 
 ## 📜 Version
 
-**98M4R3 v1.3.0**
+**98M4R3 v1.3.1**
 
 ```text
 SHA256 (98M4R3):
-8ea73d8868f74c9cd802bdc4cffe33fc6bc1fb7ab7adda3b8a6b58367b0f7180
+34f9bc51d49258e312bdf5f5bae8a2b25288a153dc12a3464b7a632e9197e3f3
 ```
 
 The embedded deployment engines retain their original copyright headers. The
-InstaPhone webphone is distributed under the **GNU Affero General Public License
-v3**; see the `LICENSE` file included with the InstaPhone application.
+DEAD COW PHONE webphone is distributed under the **GNU Affero General Public License
+v3**; see the `LICENSE` file included with the DEAD COW PHONE application.
 
 <div align="center">
 
