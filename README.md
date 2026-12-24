@@ -13,7 +13,7 @@
 
 **A standalone, menu-driven deployment and restore toolkit for ViciDial servers.**
 
-[![Version](https://img.shields.io/badge/version-1.3.1-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
+[![Version](https://img.shields.io/badge/version-1.3.2-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
 [![Bash](https://img.shields.io/badge/bash-4%2B-1e293b?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Platform](https://img.shields.io/badge/platform-Linux-f59e0b?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
 [![ViciDial](https://img.shields.io/badge/ViciDial-2.14-0ea5e9?style=for-the-badge)](https://www.vicidial.com/)
@@ -35,10 +35,9 @@ rollback script for each one.
 > [!NOTE]
 > Designed for a freshly deployed ViciDial web node. Run as **root**.
 >
-> The webphone now brands as **DEAD COW PHONE** and is laid out for the
-> standard ViciDial webphone iframe (**408 x 228px**). Its folder and entry file
-> remain `instaphone/instaphone.php` so existing Webphone URLs and backups keep
-> working.
+> The webphone brands as **DEAD COW PHONE** and is laid out for the
+> standard ViciDial webphone iframe (**408 x 228px**). Its web folder and entry
+> file are now `dcp/dcp.php`.
 
 ### Highlights
 
@@ -140,7 +139,7 @@ sudo ./98M4R3 --dry-run
 |---|---|
 | `--webroot DIR` | ViciDial web root (auto-detected) |
 | `--agcroot DIR` | Agent web root (default: sibling `agc`) |
-| `--dialer-webroot DIR` | Dialer domain root containing `vicidial/`, `agc/`, `instaphone/` |
+| `--dialer-webroot DIR` | Dialer domain root containing `vicidial/`, `agc/`, `dcp/` |
 | `--dynportal-dir DIR` | Directory containing DynPortal `defaults.inc.php` |
 | `--firewall FILE` | Path to `VB-firewall` (default: `/usr/bin/VB-firewall`) |
 | `--db NAME` | MySQL database (default: from `/etc/astguiclient.conf`) |
@@ -179,7 +178,7 @@ When **option 9** is applied:
   favicons (including `apple-touch-icon.png`).
 - Generated PNG/GIF assets use a transparent background. JPEG targets receive
   a white background because JPEG does not support transparency.
-- The console finds `instaphone.php`, builds the full `https://...` link, and
+- The console finds `dcp.php`, builds the full `https://...` link, and
   asks before updating `system_settings.webphone_url`.
 - A `system_settings` database dump is saved in the run directory before the
   Webphone URL is changed.
@@ -286,11 +285,11 @@ option is marked unavailable before any change.
 
 ## 📜 Version
 
-**98M4R3 v1.3.1**
+**98M4R3 v1.3.2**
 
 ```text
 SHA256 (98M4R3):
-34f9bc51d49258e312bdf5f5bae8a2b25288a153dc12a3464b7a632e9197e3f3
+0df4bf7a5360c64c7d8114a3d7b3c75822252eba5ebdba6f711f54b5698622a9
 ```
 
 The embedded deployment engines retain their original copyright headers. The
