@@ -13,7 +13,7 @@
 
 **A standalone, menu-driven deployment and restore toolkit for ViciDial servers.**
 
-[![Version](https://img.shields.io/badge/version-1.3.2-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
+[![Version](https://img.shields.io/badge/version-1.3.3-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
 [![Bash](https://img.shields.io/badge/bash-4%2B-1e293b?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Platform](https://img.shields.io/badge/platform-Linux-f59e0b?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
 [![ViciDial](https://img.shields.io/badge/ViciDial-2.14-0ea5e9?style=for-the-badge)](https://www.vicidial.com/)
@@ -47,7 +47,7 @@ rollback script for each one.
 - 🎛️ **Nine deployment options** — from admin defaults to DEAD COW PHONE and dialer-wide branding
 - ♻️ **Built-in restore** — restore features, DEAD COW PHONE, logos, or the Dial Level Controller from backups
 - 🎨 **Custom branding** — logo URL or local file, transparent logos, and favicons
-- 📐 **ViciDial iframe ready** — two-column compact layout fits 408 x 228px without scrollbars
+- 📐 **ViciDial iframe ready** — two-column compact layout fits 408 x 228px with a transparent background and no scrollbars
 - 🤖 **Automation-ready** — non-interactive mode with `--yes --select ...`
 
 ---
@@ -285,11 +285,11 @@ option is marked unavailable before any change.
 
 ## 📜 Version
 
-**98M4R3 v1.3.2**
+**98M4R3 v1.3.3**
 
 ```text
 SHA256 (98M4R3):
-0df4bf7a5360c64c7d8114a3d7b3c75822252eba5ebdba6f711f54b5698622a9
+c0574b863ccf84e0748d52b52d814579091322bf37f2e4f6ac92acbe13ef31b0
 ```
 
 The embedded deployment engines retain their original copyright headers. The
