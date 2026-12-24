@@ -13,7 +13,7 @@
 
 **A standalone, menu-driven deployment and restore toolkit for ViciDial servers.**
 
-[![Version](https://img.shields.io/badge/version-1.3.11-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
+[![Version](https://img.shields.io/badge/version-1.4.0-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
 [![Bash](https://img.shields.io/badge/bash-4%2B-1e293b?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Platform](https://img.shields.io/badge/platform-Linux-f59e0b?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
 [![ViciDial](https://img.shields.io/badge/ViciDial-2.14-0ea5e9?style=for-the-badge)](https://www.vicidial.com/)
@@ -48,7 +48,7 @@ rollback script for each one.
 - ♻️ **Built-in restore** — restore features, DEAD COW PHONE, logos, or the Dial Level Controller from backups
 - 🎨 **Custom branding** — logo URL or local file, transparent logos, and favicons
 - 📐 **ViciDial iframe ready** — two-column layout keeps the rounded 408 x 228px phone card, clips the parent ViciDial wrapper and iframe to matching rounded corners, and preserves the realtime-report webphone toggle link
-- 🎧 **Reliable WebRTC audio** — Google STUN plus a local coturn TURN relay (TLS/TCP 5350, UDP/TCP 3479) with time-limited credentials
+- 🎧 **Reliable WebRTC audio** — local coturn STUN/TURN relay (TLS/TCP 5350, UDP/TCP 3479) with time-limited credentials
 - 🤖 **Automation-ready** — non-interactive mode with `--yes --select ...`
 
 ---
@@ -193,7 +193,7 @@ When **option 9** is applied:
 
 DEAD COW PHONE uses WebRTC for call audio and is configured to work on restrictive networks:
 
-- **STUN:** `stun:stun.l.google.com:19302` for public address discovery
+- **STUN:** local coturn relay (`stun:<hostname>:3479`) for address discovery
 - **TURN fallback:** local `coturn` relay configured by option 9:
   - `turns:<hostname>:5350?transport=tcp`
   - `turn:<hostname>:3479?transport=tcp`
@@ -226,7 +226,7 @@ Or launch it directly:
 ### What restore covers
 
 - Full feature rollback from a `vicidial-feature-install-*` run
-- DEAD COW PHONE / CyburPhone / logo / favicon restoration from backups
+- DEAD COW PHONE / logo / favicon restoration from backups
 - Dial Level Controller rollback
 
 > [!WARNING]
@@ -299,15 +299,14 @@ option is marked unavailable before any change.
 
 ## 📜 Version
 
-**98M4R3 v1.3.11**
+**98M4R3 v1.4.0**
 
 ```text
 SHA256 (98M4R3):
-2aaa316f3579fdb8b4f90baf1c9c3bf2f42ba72d2604b28b3c27626cfa9ba161
+4073d429d803cab42230cfd0a3cc3cb195ae3a92f052d1303edf7431ce794623
 ```
 
-The embedded deployment engines retain their original copyright headers. The
-DEAD COW PHONE webphone is distributed under the **GNU Affero General Public License
+The DEAD COW PHONE webphone is distributed under the **GNU Affero General Public License
 v3**; see the `LICENSE` file included with the DEAD COW PHONE application.
 
 <div align="center">
