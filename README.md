@@ -13,7 +13,7 @@
 
 **A standalone, menu-driven deployment and restore toolkit for ViciDial servers.**
 
-[![Version](https://img.shields.io/badge/version-1.4.0-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
+[![Version](https://img.shields.io/badge/version-1.4.1-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
 [![Bash](https://img.shields.io/badge/bash-4%2B-1e293b?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Platform](https://img.shields.io/badge/platform-Linux-f59e0b?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
 [![ViciDial](https://img.shields.io/badge/ViciDial-2.14-0ea5e9?style=for-the-badge)](https://www.vicidial.com/)
@@ -48,7 +48,7 @@ rollback script for each one.
 - ♻️ **Built-in restore** — restore features, DEAD COW PHONE, logos, or the Dial Level Controller from backups
 - 🎨 **Custom branding** — logo URL or local file, transparent logos, and favicons
 - 📐 **ViciDial iframe ready** — two-column layout keeps the rounded 408 x 228px phone card, clips the parent ViciDial wrapper and iframe to matching rounded corners, and preserves the realtime-report webphone toggle link
-- 🎧 **Reliable WebRTC audio** — local coturn STUN/TURN relay (TLS/TCP 5350, UDP/TCP 3479) with time-limited credentials
+- 🎧 **Reliable WebRTC audio** — public Google STUN plus local coturn STUN/TURN relay (TLS/TCP 5350, UDP/TCP 3479) with time-limited credentials
 - 🤖 **Automation-ready** — non-interactive mode with `--yes --select ...`
 
 ---
@@ -193,7 +193,7 @@ When **option 9** is applied:
 
 DEAD COW PHONE uses WebRTC for call audio and is configured to work on restrictive networks:
 
-- **STUN:** local coturn relay (`stun:<hostname>:3479`) for address discovery
+- **STUN:** public `stun:stun.l.google.com:19302` plus local coturn STUN (`stun:<hostname>:3479`) for address discovery
 - **TURN fallback:** local `coturn` relay configured by option 9:
   - `turns:<hostname>:5350?transport=tcp`
   - `turn:<hostname>:3479?transport=tcp`
@@ -299,7 +299,7 @@ option is marked unavailable before any change.
 
 ## 📜 Version
 
-**98M4R3 v1.4.0**
+**98M4R3 v1.4.1**
 
 ```text
 SHA256 (98M4R3):
