@@ -48,6 +48,7 @@ rollback script for each one.
 - ♻️ **Built-in restore** — restore features, DEAD COW PHONE, logos, or the Dial Level Controller from backups
 - 🎨 **Custom branding** — logo URL or local file, transparent logos, and favicons
 - 📐 **ViciDial iframe ready** — two-column layout keeps the rounded 408 x 228px phone card, clips the parent ViciDial wrapper and iframe to matching rounded corners, and preserves the realtime-report webphone toggle link
+- 🎧 **Reliable WebRTC audio** — Google STUN plus a local coturn TURN relay (TLS/TCP 5350, UDP/TCP 3479) with time-limited credentials
 - 🤖 **Automation-ready** — non-interactive mode with `--yes --select ...`
 
 ---
@@ -187,6 +188,19 @@ When **option 9** is applied:
 > [!TIP]
 > For dark dialer themes, use a light or brightly coloured logo. The header
 > logo is displayed on a transparent background without a plate.
+
+### Audio & NAT traversal (STUN + TURN)
+
+DEAD COW PHONE uses WebRTC for call audio and is configured to work on restrictive networks:
+
+- **STUN:** `stun:stun.l.google.com:19302` for public address discovery
+- **TURN fallback:** local `coturn` relay configured by option 9:
+  - `turns:<hostname>:5350?transport=tcp`
+  - `turn:<hostname>:3479?transport=tcp`
+  - `turn:<hostname>:3479?transport=udp`
+- Time-limited TURN credentials are generated per page load from `/etc/dcp/turn-secret`
+- The `coturn-secure` service is installed and configured automatically
+
 
 ---
 
