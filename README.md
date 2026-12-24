@@ -13,7 +13,7 @@
 
 **A standalone, menu-driven deployment and restore toolkit for ViciDial servers.**
 
-[![Version](https://img.shields.io/badge/version-1.3.6-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
+[![Version](https://img.shields.io/badge/version-1.3.7-22c55e?style=for-the-badge)](https://github.com/assassin-is-online/98M4R3)
 [![Bash](https://img.shields.io/badge/bash-4%2B-1e293b?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Platform](https://img.shields.io/badge/platform-Linux-f59e0b?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/)
 [![ViciDial](https://img.shields.io/badge/ViciDial-2.14-0ea5e9?style=for-the-badge)](https://www.vicidial.com/)
@@ -47,7 +47,7 @@ rollback script for each one.
 - 🎛️ **Nine deployment options** — from admin defaults to DEAD COW PHONE and dialer-wide branding
 - ♻️ **Built-in restore** — restore features, DEAD COW PHONE, logos, or the Dial Level Controller from backups
 - 🎨 **Custom branding** — logo URL or local file, transparent logos, and favicons
-- 📐 **ViciDial iframe ready** — two-column layout keeps the rounded 408 x 228px phone card and forces its parent ViciDial iframe to the same size
+- 📐 **ViciDial iframe ready** — two-column layout keeps the rounded 408 x 228px phone card and auto-fits the parent ViciDial iframe and webphone wrappers at runtime
 - 🤖 **Automation-ready** — non-interactive mode with `--yes --select ...`
 
 ---
@@ -285,11 +285,11 @@ option is marked unavailable before any change.
 
 ## 📜 Version
 
-**98M4R3 v1.3.6**
+**98M4R3 v1.3.7**
 
 ```text
 SHA256 (98M4R3):
-2833016c762b8f2ac4e4ed0621ae837ed09c807d368027c9d94b53156a0c759d
+58f5f34a664471251260b7f33cd3b4ed16fe070a657f7bedca1464db0c8a2d8a
 ```
 
 The embedded deployment engines retain their original copyright headers. The
