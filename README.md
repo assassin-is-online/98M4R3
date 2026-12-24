@@ -303,7 +303,7 @@ option is marked unavailable before any change.
 
 ```text
 SHA256 (98M4R3):
-4073d429d803cab42230cfd0a3cc3cb195ae3a92f052d1303edf7431ce794623
+5257349e279e9dbe2f363fcd09b27c72f5f5cfe2e8884ad12d2add7e6dc95bf8
 ```
 
 The DEAD COW PHONE webphone is distributed under the **GNU Affero General Public License
